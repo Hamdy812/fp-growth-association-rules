@@ -1,0 +1,4321 @@
+Number of transactions: 5
+FP-Tree:
+None:0
+  K:5
+    E:4
+      M:2
+        O:1
+          Y:1
+            N:1
+      O:2
+        Y:1
+          N:1
+        C:1
+    M:1
+      Y:1
+        C:1
+==================================================
+
+==================================================
+Min Support:0.2(1)
+Min Confidence:0.6
+==================================================
+
+L1:
+{'D'}: support count=1,support=20.00%
+{'A'}: support count=1,support=20.00%
+{'U'}: support count=1,support=20.00%
+{'I'}: support count=1,support=20.00%
+{'N'}: support count=2,support=40.00%
+{'C'}: support count=2,support=40.00%
+{'M'}: support count=3,support=60.00%
+{'O'}: support count=3,support=60.00%
+{'Y'}: support count=3,support=60.00%
+{'E'}: support count=4,support=80.00%
+{'K'}: support count=5,support=100.00%
+
+L2:
+{'D', 'K'}: support count=1,support=20.00%
+{'D', 'E'}: support count=1,support=20.00%
+{'D', 'O'}: support count=1,support=20.00%
+{'D', 'Y'}: support count=1,support=20.00%
+{'D', 'N'}: support count=1,support=20.00%
+{'A', 'K'}: support count=1,support=20.00%
+{'E', 'A'}: support count=1,support=20.00%
+{'M', 'A'}: support count=1,support=20.00%
+{'K', 'U'}: support count=1,support=20.00%
+{'M', 'U'}: support count=1,support=20.00%
+{'Y', 'U'}: support count=1,support=20.00%
+{'C', 'U'}: support count=1,support=20.00%
+{'K', 'I'}: support count=1,support=20.00%
+{'E', 'I'}: support count=1,support=20.00%
+{'O', 'I'}: support count=1,support=20.00%
+{'C', 'I'}: support count=1,support=20.00%
+{'M', 'N'}: support count=1,support=20.00%
+{'N', 'K'}: support count=2,support=40.00%
+{'E', 'N'}: support count=2,support=40.00%
+{'N', 'O'}: support count=2,support=40.00%
+{'N', 'Y'}: support count=2,support=40.00%
+{'M', 'C'}: support count=1,support=20.00%
+{'Y', 'C'}: support count=1,support=20.00%
+{'E', 'C'}: support count=1,support=20.00%
+{'O', 'C'}: support count=1,support=20.00%
+{'K', 'C'}: support count=2,support=40.00%
+{'E', 'M'}: support count=2,support=40.00%
+{'M', 'K'}: support count=3,support=60.00%
+{'M', 'O'}: support count=1,support=20.00%
+{'K', 'O'}: support count=3,support=60.00%
+{'E', 'O'}: support count=3,support=60.00%
+{'E', 'Y'}: support count=2,support=40.00%
+{'M', 'Y'}: support count=2,support=40.00%
+{'Y', 'O'}: support count=2,support=40.00%
+{'Y', 'K'}: support count=3,support=60.00%
+{'E', 'K'}: support count=4,support=80.00%
+
+L3:
+{'D', 'E', 'K'}: support count=1,support=20.00%
+{'D', 'K', 'O'}: support count=1,support=20.00%
+{'D', 'E', 'O'}: support count=1,support=20.00%
+{'D', 'Y', 'K'}: support count=1,support=20.00%
+{'D', 'Y', 'E'}: support count=1,support=20.00%
+{'D', 'Y', 'O'}: support count=1,support=20.00%
+{'D', 'N', 'K'}: support count=1,support=20.00%
+{'D', 'N', 'E'}: support count=1,support=20.00%
+{'D', 'N', 'O'}: support count=1,support=20.00%
+{'D', 'N', 'Y'}: support count=1,support=20.00%
+{'E', 'A', 'K'}: support count=1,support=20.00%
+{'M', 'A', 'K'}: support count=1,support=20.00%
+{'E', 'M', 'A'}: support count=1,support=20.00%
+{'M', 'K', 'U'}: support count=1,support=20.00%
+{'Y', 'K', 'U'}: support count=1,support=20.00%
+{'M', 'Y', 'U'}: support count=1,support=20.00%
+{'C', 'K', 'U'}: support count=1,support=20.00%
+{'M', 'C', 'U'}: support count=1,support=20.00%
+{'Y', 'C', 'U'}: support count=1,support=20.00%
+{'E', 'K', 'I'}: support count=1,support=20.00%
+{'K', 'O', 'I'}: support count=1,support=20.00%
+{'E', 'O', 'I'}: support count=1,support=20.00%
+{'K', 'C', 'I'}: support count=1,support=20.00%
+{'E', 'C', 'I'}: support count=1,support=20.00%
+{'O', 'C', 'I'}: support count=1,support=20.00%
+{'M', 'N', 'K'}: support count=1,support=20.00%
+{'M', 'N', 'E'}: support count=1,support=20.00%
+{'E', 'N', 'K'}: support count=2,support=40.00%
+{'M', 'N', 'O'}: support count=1,support=20.00%
+{'N', 'K', 'O'}: support count=2,support=40.00%
+{'E', 'N', 'O'}: support count=2,support=40.00%
+{'M', 'N', 'Y'}: support count=1,support=20.00%
+{'N', 'K', 'Y'}: support count=2,support=40.00%
+{'E', 'N', 'Y'}: support count=2,support=40.00%
+{'N', 'O', 'Y'}: support count=2,support=40.00%
+{'M', 'K', 'C'}: support count=1,support=20.00%
+{'Y', 'K', 'C'}: support count=1,support=20.00%
+{'M', 'Y', 'C'}: support count=1,support=20.00%
+{'E', 'K', 'C'}: support count=1,support=20.00%
+{'O', 'K', 'C'}: support count=1,support=20.00%
+{'O', 'E', 'C'}: support count=1,support=20.00%
+{'E', 'M', 'K'}: support count=2,support=40.00%
+{'M', 'K', 'O'}: support count=1,support=20.00%
+{'E', 'M', 'O'}: support count=1,support=20.00%
+{'E', 'K', 'O'}: support count=3,support=60.00%
+{'E', 'Y', 'K'}: support count=2,support=40.00%
+{'M', 'Y', 'E'}: support count=1,support=20.00%
+{'M', 'Y', 'K'}: support count=2,support=40.00%
+{'M', 'Y', 'O'}: support count=1,support=20.00%
+{'Y', 'K', 'O'}: support count=2,support=40.00%
+{'E', 'Y', 'O'}: support count=2,support=40.00%
+
+L4:
+{'D', 'E', 'K', 'O'}: support count=1,support=20.00%
+{'D', 'Y', 'E', 'K'}: support count=1,support=20.00%
+{'D', 'Y', 'K', 'O'}: support count=1,support=20.00%
+{'D', 'Y', 'E', 'O'}: support count=1,support=20.00%
+{'D', 'N', 'E', 'K'}: support count=1,support=20.00%
+{'D', 'N', 'K', 'O'}: support count=1,support=20.00%
+{'D', 'N', 'E', 'O'}: support count=1,support=20.00%
+{'D', 'N', 'K', 'Y'}: support count=1,support=20.00%
+{'D', 'N', 'E', 'Y'}: support count=1,support=20.00%
+{'D', 'N', 'O', 'Y'}: support count=1,support=20.00%
+{'E', 'M', 'A', 'K'}: support count=1,support=20.00%
+{'M', 'Y', 'K', 'U'}: support count=1,support=20.00%
+{'M', 'C', 'K', 'U'}: support count=1,support=20.00%
+{'Y', 'C', 'K', 'U'}: support count=1,support=20.00%
+{'M', 'Y', 'C', 'U'}: support count=1,support=20.00%
+{'E', 'K', 'O', 'I'}: support count=1,support=20.00%
+{'E', 'K', 'C', 'I'}: support count=1,support=20.00%
+{'O', 'K', 'C', 'I'}: support count=1,support=20.00%
+{'O', 'E', 'C', 'I'}: support count=1,support=20.00%
+{'M', 'N', 'E', 'K'}: support count=1,support=20.00%
+{'M', 'N', 'K', 'O'}: support count=1,support=20.00%
+{'M', 'N', 'E', 'O'}: support count=1,support=20.00%
+{'E', 'N', 'K', 'O'}: support count=2,support=40.00%
+{'M', 'N', 'K', 'Y'}: support count=1,support=20.00%
+{'M', 'N', 'E', 'Y'}: support count=1,support=20.00%
+{'E', 'N', 'K', 'Y'}: support count=2,support=40.00%
+{'M', 'N', 'O', 'Y'}: support count=1,support=20.00%
+{'N', 'K', 'O', 'Y'}: support count=2,support=40.00%
+{'E', 'N', 'O', 'Y'}: support count=2,support=40.00%
+{'M', 'Y', 'K', 'C'}: support count=1,support=20.00%
+{'O', 'E', 'K', 'C'}: support count=1,support=20.00%
+{'E', 'M', 'K', 'O'}: support count=1,support=20.00%
+{'M', 'Y', 'E', 'K'}: support count=1,support=20.00%
+{'M', 'Y', 'K', 'O'}: support count=1,support=20.00%
+{'M', 'Y', 'E', 'O'}: support count=1,support=20.00%
+{'E', 'Y', 'K', 'O'}: support count=2,support=40.00%
+
+L5:
+{'Y', 'K', 'E', 'O', 'D'}: support count=1,support=20.00%
+{'N', 'K', 'E', 'O', 'D'}: support count=1,support=20.00%
+{'N', 'Y', 'K', 'E', 'D'}: support count=1,support=20.00%
+{'N', 'Y', 'K', 'D', 'O'}: support count=1,support=20.00%
+{'N', 'Y', 'E', 'O', 'D'}: support count=1,support=20.00%
+{'M', 'Y', 'K', 'C', 'U'}: support count=1,support=20.00%
+{'K', 'C', 'E', 'O', 'I'}: support count=1,support=20.00%
+{'M', 'N', 'K', 'E', 'O'}: support count=1,support=20.00%
+{'M', 'N', 'Y', 'K', 'E'}: support count=1,support=20.00%
+{'M', 'N', 'Y', 'K', 'O'}: support count=1,support=20.00%
+{'M', 'N', 'Y', 'E', 'O'}: support count=1,support=20.00%
+{'N', 'Y', 'K', 'E', 'O'}: support count=2,support=40.00%
+{'M', 'Y', 'K', 'E', 'O'}: support count=1,support=20.00%
+
+L6:
+{'N', 'Y', 'K', 'E', 'O', 'D'}: support count=1,support=20.00%
+{'M', 'N', 'Y', 'K', 'E', 'O'}: support count=1,support=20.00%
+U ->C, M
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, M ->U
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+U ->C, K, M
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, M ->K, U
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+K, U ->C, M
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, K, M ->U
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+U ->C, Y
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, Y ->U
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+U ->C, K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, Y ->K, U
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+K, U ->C, Y
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, K, Y ->U
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+U ->C, M, Y
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, M ->U, Y
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+M, U ->C, Y
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, Y ->M, U
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+U, Y ->C, M
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, M, Y ->U
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+U ->C, K, M, Y
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, M ->K, U, Y
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+M, U ->C, K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+K, U ->C, M, Y
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, Y ->K, M, U
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+U, Y ->C, K, M
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, K, M ->U, Y
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+K, M, U ->C, Y
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, M, Y ->K, U
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, K, Y ->M, U
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+K, U, Y ->C, M
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, K, M, Y ->U
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+I ->C, E
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, E ->I
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+I ->C, E, K
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, E ->I, K
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+I, K ->C, E
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, E, K ->I
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+I ->C, O
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, O ->I
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+I ->C, K, O
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, O ->I, K
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+I, K ->C, O
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, K, O ->I
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+I ->C, E, O
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, O ->E, I
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+I, O ->C, E
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, E ->I, O
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+E, I ->C, O
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, E, O ->I
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+I ->C, E, K, O
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+I, K ->C, E, O
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, O ->E, I, K
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+I, O ->C, E, K
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, E ->I, K, O
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+E, I ->C, K, O
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, K, O ->E, I
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+I, K, O ->C, E
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, E, K ->I, O
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+E, I, K ->C, O
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, E, O ->I, K
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+C, E, K, O ->I
+Support:20.00%
+Confidence:100.00%
+Lift:5.00
+
+D ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->E, K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->K, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K ->O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->E, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E ->O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->E, K, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K ->E, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E ->K, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O ->E, K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, K ->O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, O ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->E, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->E, K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K ->E, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, K ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->K, N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K ->N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, O ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->E, N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E ->N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O ->E, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, O ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->E, K, N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K ->E, N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E ->K, N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O ->E, K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, K ->N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, O ->E, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, O ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, K, O ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->K, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K ->N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, Y ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->E, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, N ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E ->N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, Y ->E, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->E, K, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, N ->E, K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K ->E, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E ->K, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, Y ->E, K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, N ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, K ->N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, Y ->E, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, Y ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, K, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->N, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, N ->O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O ->N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, Y ->N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->K, N, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, N ->K, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K ->N, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O ->K, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, Y ->K, N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, N ->O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, O ->N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, Y ->N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O, Y ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, O, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->E, N, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, N ->E, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E ->N, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O ->E, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, Y ->E, N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, N ->O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, N, O ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, O ->N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, Y ->N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O, Y ->E, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, O, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->E, K, N, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, N ->E, K, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K ->E, N, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E ->K, N, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O ->E, K, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, Y ->E, K, N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, N ->E, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, N ->K, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, N, O ->E, K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, K ->N, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, O ->E, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, Y ->E, N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, O ->K, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, Y ->K, N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, O, Y ->E, K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, K, N ->O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, N, O ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, K, O ->N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, K, Y ->N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, K, O, Y ->E, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, O, Y ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D, E, K, O, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+A ->E, M
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+A ->E, K, M
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+A, K ->E, M
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+U ->M, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+U ->K, M, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, U ->M, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+U ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+U ->C, K
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, U ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, U ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, U ->C, K
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, U ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+U, Y ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+U, Y ->C, K
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, U, Y ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+C, U ->M, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, U, Y ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+C, U ->K, M, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, U, Y ->C, K
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+C, K, U ->M, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, U, Y ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+I ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+I ->C, K
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+I, K ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, I ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, I ->C, K
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, I, K ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+I, O ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+I, O ->C, K
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+I, K, O ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, I, O ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, I, O ->C, K
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, I, K, O ->C
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, O ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O ->E, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, M, O ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O ->E, K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, O ->E, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, M, O ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, M, O ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, N ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, M, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, N ->E, K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, N ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, M, Y ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, M, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+N ->E, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, Y ->N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N ->E, K, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, Y ->K, N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+K, N ->E, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, Y ->N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N ->O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+O, Y ->N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+M, N ->O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O ->N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, N ->K, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O ->K, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, N ->O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, O ->N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O, Y ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, O, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, N ->E, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O ->E, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, N, O ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, M, N ->O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O, Y ->E, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, M, O ->N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, M, Y ->N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, M, O, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, N ->E, K, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O ->E, K, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, N ->E, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, N, O ->E, K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, M, N ->K, O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, O ->E, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O, Y ->E, K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, M, O ->K, N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, M, Y ->K, N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, N, O ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, M, N ->O, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, O, Y ->E, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, M, O ->N, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, M, Y ->N, O
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, M, O, Y ->K, N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, M, O, Y ->N
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+N ->K, O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+K, N ->O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+O, Y ->K, N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+K, O, Y ->N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N ->E, O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, N ->O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, Y ->N, O
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N, O ->E, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+O, Y ->E, N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, O, Y ->N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N ->E, K, O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+K, N ->E, O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N, O ->E, K, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, N ->K, O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+O, Y ->E, K, N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, Y ->K, N, O
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+K, N, O ->E, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, N ->O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+K, O, Y ->E, N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, Y ->N, O
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, O, Y ->K, N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, O, Y ->N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+M, O ->E, K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+K, M, O ->E, Y
+Support:20.00%
+Confidence:100.00%
+Lift:2.50
+
+D ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, K ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D ->E, K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, K ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, K ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, K ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, K ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, Y ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, O ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, K, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, K, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, Y ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, Y ->E, K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, K, Y ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, O ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, Y ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, K, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, K, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, N ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, N ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, K, N ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, N ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, N ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, N ->E, K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, K, N ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, N ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, K, N ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, N ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, N ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, K, N ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, N ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, N ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, K, N ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, N, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, N, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, N, O ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, N, Y ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, K, N, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, K, N, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, N, Y ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, N, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, N, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, N, Y ->E, K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, K, N, Y ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, N, O ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, N, Y ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, K, N, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+D, E, K, N, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+A ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+A ->K, M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+A, K ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+A, E ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+A, E ->K, M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+A, E, K ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+U ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+U ->K, M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+K, U ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+U ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+U ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+K, U ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, U ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+U, Y ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, U ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+U, Y ->K, M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+K, M, U ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+K, U, Y ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, U ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, U ->K, M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, K, U ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, U ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, U ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, K, U ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, M, U ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, U, Y ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, M, U ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, U, Y ->K, M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, K, M, U ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, K, U, Y ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+I ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+I ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+I, K ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+I ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, I ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+I ->E, K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, I ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+I, K ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, I, K ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, I ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, I ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, I, K ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, I ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, E, I ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, I ->E, K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, I, K ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, E, I ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, E, I, K ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+N ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+M, N ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, N ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+K, M, N ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, N ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, M, N ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, N ->E, K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+K, M, N ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, M, N ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, M, N ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+N ->K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+K, N ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N ->E, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N ->E, K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N ->K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+K, N ->E, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, N ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+M, N ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, N ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+K, M, N ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, M, N ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, M, N ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, M, N ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+N ->K, Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+K, N ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N ->K, Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, N ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N, O ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N, Y ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+M, N, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, N, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, N, O ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, N, Y ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+K, M, N, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+K, M, N, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, N, Y ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, M, N, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, M, N, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, N, Y ->E, K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+K, M, N, Y ->E, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, M, N, O ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, M, N, Y ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, M, N, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, M, N, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+N, O ->K, Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N, Y ->K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+K, N, O ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+K, N, Y ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N, Y ->E, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N, O ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N, Y ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N, Y ->E, K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+K, N, Y ->E, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N, O ->K, Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N, Y ->K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, N, O ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, N, Y ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+C, M ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, Y ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, M ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, Y ->K, M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, K, M ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, K, Y ->M
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, E ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, E ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+C, E, K ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+M, O ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+K, M, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, M, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, M, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, M, O ->K, Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, M, Y ->K, O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, M, O ->Y
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, M, Y ->O
+Support:20.00%
+Confidence:100.00%
+Lift:1.67
+
+E, Y ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, Y ->K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, Y ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+O ->N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+O ->K, N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+K, O ->N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+O ->E, N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+E, O ->N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+O ->E, K, N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+E, O ->K, N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+K, O ->E, N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+E, K, O ->N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+Y ->N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+Y ->K, N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+K, Y ->N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+Y ->E, N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+Y ->E, K, N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+K, Y ->E, N
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+O ->N, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+Y ->N, O
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+O ->K, N, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+Y ->K, N, O
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+K, O ->N, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+K, Y ->N, O
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+O ->E, N, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+Y ->E, N, O
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+E, O ->N, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+O ->E, K, N, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+Y ->E, K, N, O
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+K, O ->E, N, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+K, Y ->E, N, O
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+E, O ->K, N, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+E, K, O ->N, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+O ->E, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+O ->E, K, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+K, O ->E, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.67
+
+D ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, K ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, O ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, K, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, Y ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, K, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, O, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, O, Y ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, K, O, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, N ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, N ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, K, N ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, N, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, N, O ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, K, N, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, N, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, N, Y ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, K, N, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, N, O, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, N, O, Y ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+D, K, N, O, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+A ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+A ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+A, K ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+A, M ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+A, M ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+A, K, M ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+I ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+I ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+I, K ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+I, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+I, O ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+I, K, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+C, I ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+C, I ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+C, I, K ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+C, I, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+C, I, O ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+C, I, K, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+M, N ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+M, N ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+K, M, N ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+N ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+N ->E, K
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+K, N ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+M, N, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+M, N, O ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+K, M, N, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+N, O ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+N, O ->E, K
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+K, N, O ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+M, N, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+M, N, Y ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+K, M, N, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+N, Y ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+N, Y ->E, K
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+K, N, Y ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+M, N, O, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+M, N, O, Y ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+K, M, N, O, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+N, O, Y ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+N, O, Y ->E, K
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+K, N, O, Y ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+C, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+C, O ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+C, K, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+M, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+M, O ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+K, M, O ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+E ->O
+Support:60.00%
+Confidence:75.00%
+Lift:1.25
+
+O ->E
+Support:60.00%
+Confidence:100.00%
+Lift:1.25
+
+E ->K, O
+Support:60.00%
+Confidence:75.00%
+Lift:1.25
+
+O ->E, K
+Support:60.00%
+Confidence:100.00%
+Lift:1.25
+
+E, K ->O
+Support:60.00%
+Confidence:75.00%
+Lift:1.25
+
+K, O ->E
+Support:60.00%
+Confidence:100.00%
+Lift:1.25
+
+M, O, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+M, O, Y ->E, K
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+K, M, O, Y ->E
+Support:20.00%
+Confidence:100.00%
+Lift:1.25
+
+O, Y ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+O, Y ->E, K
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+K, O, Y ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+M ->Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+Y ->M
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+M ->K, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+Y ->K, M
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+K, M ->Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+K, Y ->M
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+Y ->O
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+O ->Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+Y ->K, O
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+O ->K, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+K, Y ->O
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+K, O ->Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+Y ->E, O
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+E, O ->Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+Y ->E, K, O
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+E, O ->K, Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+K, Y ->E, O
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+E, K, O ->Y
+Support:40.00%
+Confidence:66.67%
+Lift:1.11
+
+D ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, E ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, E, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, E, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, O, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, E, O, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, N ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, E, N ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, N, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, E, N, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, N, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, E, N, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, N, O, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+D, E, N, O, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+A ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+A, E ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+A, M ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+A, E, M ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+U ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+M, U ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+U, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+M, U, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, U ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, M, U ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, U, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, M, U, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+I ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+E, I ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+I, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+E, I, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, I ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, E, I ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, I, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, E, I, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+M, N ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+E, M, N ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+N ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, N ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+M, N, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+E, M, N, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+N, O ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, N, O ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+M, N, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+E, M, N, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+N, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, N, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+M, N, O, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+E, M, N, O, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+N, O, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, N, O, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+C, M ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, M, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, E ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C, E, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+C ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, M ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+M ->K
+Support:60.00%
+Confidence:100.00%
+Lift:1.00
+
+K ->M
+Support:60.00%
+Confidence:60.00%
+Lift:1.00
+
+M, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+E, M, O ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+K ->O
+Support:60.00%
+Confidence:60.00%
+Lift:1.00
+
+O ->K
+Support:60.00%
+Confidence:100.00%
+Lift:1.00
+
+K ->E, O
+Support:60.00%
+Confidence:60.00%
+Lift:1.00
+
+E, O ->K
+Support:60.00%
+Confidence:100.00%
+Lift:1.00
+
+E, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, M, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+M, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+M, O, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+E, M, O, Y ->K
+Support:20.00%
+Confidence:100.00%
+Lift:1.00
+
+O, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, O, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+Y ->K
+Support:60.00%
+Confidence:100.00%
+Lift:1.00
+
+K ->Y
+Support:60.00%
+Confidence:60.00%
+Lift:1.00
+
+E ->K
+Support:80.00%
+Confidence:100.00%
+Lift:1.00
+
+K ->E
+Support:80.00%
+Confidence:80.00%
+Lift:1.00
+
+M ->E
+Support:40.00%
+Confidence:66.67%
+Lift:0.83
+
+M ->E, K
+Support:40.00%
+Confidence:66.67%
+Lift:0.83
+
+K, M ->E
+Support:40.00%
+Confidence:66.67%
+Lift:0.83
+
+Y ->E
+Support:40.00%
+Confidence:66.67%
+Lift:0.83
+
+Y ->E, K
+Support:40.00%
+Confidence:66.67%
+Lift:0.83
+
+K, Y ->E
+Support:40.00%
+Confidence:66.67%
+Lift:0.83
+
+
+==================================================
+Min Support:0.4(2)
+Min Confidence:0.7
+==================================================
+
+L1:
+{'N'}: support count=2,support=40.00%
+{'C'}: support count=2,support=40.00%
+{'M'}: support count=3,support=60.00%
+{'O'}: support count=3,support=60.00%
+{'Y'}: support count=3,support=60.00%
+{'E'}: support count=4,support=80.00%
+{'K'}: support count=5,support=100.00%
+
+L2:
+{'N', 'K'}: support count=2,support=40.00%
+{'E', 'N'}: support count=2,support=40.00%
+{'N', 'O'}: support count=2,support=40.00%
+{'N', 'Y'}: support count=2,support=40.00%
+{'K', 'C'}: support count=2,support=40.00%
+{'E', 'M'}: support count=2,support=40.00%
+{'M', 'K'}: support count=3,support=60.00%
+{'K', 'O'}: support count=3,support=60.00%
+{'E', 'O'}: support count=3,support=60.00%
+{'E', 'Y'}: support count=2,support=40.00%
+{'M', 'Y'}: support count=2,support=40.00%
+{'Y', 'O'}: support count=2,support=40.00%
+{'Y', 'K'}: support count=3,support=60.00%
+{'E', 'K'}: support count=4,support=80.00%
+
+L3:
+{'E', 'N', 'K'}: support count=2,support=40.00%
+{'N', 'K', 'O'}: support count=2,support=40.00%
+{'E', 'N', 'O'}: support count=2,support=40.00%
+{'N', 'K', 'Y'}: support count=2,support=40.00%
+{'E', 'N', 'Y'}: support count=2,support=40.00%
+{'N', 'O', 'Y'}: support count=2,support=40.00%
+{'E', 'M', 'K'}: support count=2,support=40.00%
+{'E', 'K', 'O'}: support count=3,support=60.00%
+{'E', 'Y', 'K'}: support count=2,support=40.00%
+{'M', 'Y', 'K'}: support count=2,support=40.00%
+{'Y', 'K', 'O'}: support count=2,support=40.00%
+{'E', 'Y', 'O'}: support count=2,support=40.00%
+
+L4:
+{'E', 'N', 'K', 'O'}: support count=2,support=40.00%
+{'E', 'N', 'K', 'Y'}: support count=2,support=40.00%
+{'N', 'K', 'O', 'Y'}: support count=2,support=40.00%
+{'E', 'N', 'O', 'Y'}: support count=2,support=40.00%
+{'E', 'Y', 'K', 'O'}: support count=2,support=40.00%
+
+L5:
+{'N', 'Y', 'K', 'E', 'O'}: support count=2,support=40.00%
+N ->E, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, Y ->N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N ->E, K, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, Y ->K, N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+K, N ->E, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, Y ->N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N ->O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+O, Y ->N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N ->K, O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+K, N ->O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+O, Y ->K, N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+K, O, Y ->N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N ->E, O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, N ->O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, Y ->N, O
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N, O ->E, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+O, Y ->E, N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, O, Y ->N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N ->E, K, O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+K, N ->E, O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N, O ->E, K, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, N ->K, O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+O, Y ->E, K, N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, Y ->K, N, O
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+K, N, O ->E, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, N ->O, Y
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+K, O, Y ->E, N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, Y ->N, O
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, O, Y ->K, N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+E, K, O, Y ->N
+Support:40.00%
+Confidence:100.00%
+Lift:2.50
+
+N ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N ->K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+K, N ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N ->E, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N ->E, K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N ->K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+K, N ->E, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, N ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N ->K, Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+K, N ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N ->K, Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, N ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N, O ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N, Y ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N, O ->K, Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N, Y ->K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+K, N, O ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+K, N, Y ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N, Y ->E, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N, O ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N, Y ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N, Y ->E, K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+K, N, Y ->E, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N, O ->K, Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, N, Y ->K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, N, O ->Y
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, N, Y ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, Y ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, Y ->K, O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+E, K, Y ->O
+Support:40.00%
+Confidence:100.00%
+Lift:1.67
+
+N ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+N ->E, K
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+K, N ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+N, O ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+N, O ->E, K
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+K, N, O ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+N, Y ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+N, Y ->E, K
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+K, N, Y ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+N, O, Y ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+N, O, Y ->E, K
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+K, N, O, Y ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+E ->O
+Support:60.00%
+Confidence:75.00%
+Lift:1.25
+
+O ->E
+Support:60.00%
+Confidence:100.00%
+Lift:1.25
+
+E ->K, O
+Support:60.00%
+Confidence:75.00%
+Lift:1.25
+
+O ->E, K
+Support:60.00%
+Confidence:100.00%
+Lift:1.25
+
+E, K ->O
+Support:60.00%
+Confidence:75.00%
+Lift:1.25
+
+K, O ->E
+Support:60.00%
+Confidence:100.00%
+Lift:1.25
+
+O, Y ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+O, Y ->E, K
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+K, O, Y ->E
+Support:40.00%
+Confidence:100.00%
+Lift:1.25
+
+N ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, N ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+N, O ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, N, O ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+N, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, N, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+N, O, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, N, O, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+C ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, M ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+M ->K
+Support:60.00%
+Confidence:100.00%
+Lift:1.00
+
+O ->K
+Support:60.00%
+Confidence:100.00%
+Lift:1.00
+
+E, O ->K
+Support:60.00%
+Confidence:100.00%
+Lift:1.00
+
+E, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+M, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+O, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+E, O, Y ->K
+Support:40.00%
+Confidence:100.00%
+Lift:1.00
+
+Y ->K
+Support:60.00%
+Confidence:100.00%
+Lift:1.00
+
+E ->K
+Support:80.00%
+Confidence:100.00%
+Lift:1.00
+
+K ->E
+Support:80.00%
+Confidence:80.00%
+Lift:1.00
+
+
+==================================================
+Min Support:0.6(3)
+Min Confidence:0.8
+==================================================
+
+L1:
+{'M'}: support count=3,support=60.00%
+{'O'}: support count=3,support=60.00%
+{'Y'}: support count=3,support=60.00%
+{'E'}: support count=4,support=80.00%
+{'K'}: support count=5,support=100.00%
+
+L2:
+{'M', 'K'}: support count=3,support=60.00%
+{'K', 'O'}: support count=3,support=60.00%
+{'E', 'O'}: support count=3,support=60.00%
+{'Y', 'K'}: support count=3,support=60.00%
+{'E', 'K'}: support count=4,support=80.00%
+
+L3:
+{'E', 'K', 'O'}: support count=3,support=60.00%
+O ->E
+Support:60.00%
+Confidence:100.00%
+Lift:1.25
+
+O ->E, K
+Support:60.00%
+Confidence:100.00%
+Lift:1.25
+
+K, O ->E
+Support:60.00%
+Confidence:100.00%
+Lift:1.25
+
+M ->K
+Support:60.00%
+Confidence:100.00%
+Lift:1.00
+
+O ->K
+Support:60.00%
+Confidence:100.00%
+Lift:1.00
+
+E, O ->K
+Support:60.00%
+Confidence:100.00%
+Lift:1.00
+
+Y ->K
+Support:60.00%
+Confidence:100.00%
+Lift:1.00
+
+E ->K
+Support:80.00%
+Confidence:100.00%
+Lift:1.00
+
+K ->E
+Support:80.00%
+Confidence:80.00%
+Lift:1.00
+
+
+==================================================
+Min Support:0.8(4)
+Min Confidence:0.9
+==================================================
+
+L1:
+{'E'}: support count=4,support=80.00%
+{'K'}: support count=5,support=100.00%
+
+L2:
+{'E', 'K'}: support count=4,support=80.00%
+E ->K
+Support:80.00%
+Confidence:100.00%
+Lift:1.00
+
+
+=================================================================
+SUMMARY
+=================================================================
+Min Support    Min Confidence    Itemsets       Rules     
+----------------------------------------------------------
+0.2            0.6               149            694       
+0.4            0.7               39             104       
+0.6            0.8               11             9         
+0.8            0.9               3              1         
