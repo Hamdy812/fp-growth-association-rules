@@ -49,4 +49,3 @@ Raising the thresholds sharply reduces the number of itemsets and rules.
 
 ## Authors
 - Hamdy
-- Khalid
